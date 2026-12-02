@@ -61,6 +61,7 @@ zls = "0.15"
 "npm:typescript" = "latest"
 "npm:typescript-language-server" = "latest"
 "npm:vim-language-server" = "latest"
+"npm:yaml-language-server" = "latest"
 "pipx:aider-chat" = { version = "latest", uvx_args = "--python 3.12 --with boto3" }
 "pipx:basedpyright" = "latest"
 "pipx:ty" = "latest"
